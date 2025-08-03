@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <path
+      android:pathData="M11,21L10,17L8,14V8"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.5"
+      android:fillColor="#00000000"
+      android:strokeColor="#4B4F63"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M5,14L4,11L8,8L11,10L14,10.5"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.5"
+      android:fillColor="#00000000"
+      android:strokeColor="#4B4F63"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M8,4m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.5"
+      android:fillColor="#00000000"
+      android:strokeColor="#4B4F63"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M7,17L5,21"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.5"
+      android:fillColor="#00000000"
+      android:strokeColor="#4B4F63"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M16,21V12.5C16,11.672 16.672,11 17.5,11C18.328,11 19,11.672 19,12.5V13"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.5"
+      android:fillColor="#00000000"
+      android:strokeColor="#4B4F63"
+      android:strokeLineCap="round"/>
+</vector>

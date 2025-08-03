@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">TripMate</string>
+    <string name="intro_title_1">Find Your Dream Adventure Here</string>
+    <string name="intro_body_1">Explore unique destinations and plan unforgettable journeys.</string>
+    <string name="intro_title_2">Easily Save Your Favorite Journeys</string>
+    <string name="intro_body_2">Quickly save and revisit your favorite spots with TripMate.</string>
+    <string name="intro_title_3">Plan Your Dream Trip With TripMate</string>
+    <string name="intro_body_3">Plan your dream trip with ease and make it unforgettable.</string>
+    <string name="location_title">What Is Your Location?</string>
+    <string name="location_description">we need to know your location in order to suggest nearby services</string>
+    <string name="allow_location_access">Allow Location Access</string>
+    <string name="continue_text">Allow Location Access</string>
+    <string name="set_location_manually">Set Location Manually</string>
+    <string name="skip">Skip</string>
+    <string name="get_started">Get Started</string>
+    <string name="location_permission_needed">Location permission is needed for better experience</string>
+    <string name="cd_skip_button">Skip onboarding</string>
+    <string name="cd_back_arrow">Go back</string>
+    <string name="cd_onboarding_image">Onboarding illustration</string>
+    <string name="cd_location_background">Location access illustration</string>
+    <string name="cd_next_arrow">Next</string>
+    <string name="error_location_permission_denied">Location permission denied. You can enable it later in settings.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

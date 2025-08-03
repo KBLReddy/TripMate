@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="24dp"
+    android:viewportWidth="32"
+    android:viewportHeight="24">
+  <group>
+    <clip-path
+        android:pathData="M0,4C0,1.791 1.791,0 4,0H28C30.209,0 32,1.791 32,4V20C32,22.209 30.209,24 28,24H4C1.791,24 0,22.209 0,20V4Z"/>
+    <group>
+      <clip-path
+          android:pathData="M0,0H32.002V24H0V0Z"/>
+      <path
+          android:pathData="M0,0H36.037V6H0V0Z"
+          android:fillColor="#FFFF00"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M0,6H36.037V12H0V6Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M0,12H36.037V18H0V12Z"
+          android:fillColor="#BE0027"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M0,18H36.037V24H0V18Z"
+          android:fillColor="#3B5AA3"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M0,0V24L17.902,12.033L0,0Z"
+          android:fillColor="#239E46"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M7.37,6.628C3.385,6.427 1.562,9.605 1.566,12.061C1.557,14.967 4.313,17.358 6.854,17.217C5.485,16.57 3.807,14.747 3.798,12.047C3.784,9.605 5.18,7.477 7.374,6.628H7.37Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M7.313,9.234L6.751,8.798L6.066,9.014L6.31,8.339L5.898,7.758L6.61,7.786L7.032,7.209L7.234,7.898L7.909,8.123L7.318,8.522L7.313,9.234ZM7.299,11.677L6.737,11.236L6.052,11.451L6.301,10.781L5.884,10.2L6.601,10.223L7.023,9.652L7.22,10.336L7.899,10.566L7.304,10.964L7.299,11.677ZM7.309,14.142L6.746,13.701L6.066,13.917L6.31,13.247L5.898,12.666L6.61,12.689L7.032,12.117L7.234,12.802L7.909,13.026L7.318,13.43L7.309,14.142ZM7.299,16.626L6.737,16.191L6.048,16.406L6.296,15.731L5.879,15.15L6.596,15.178L7.018,14.601L7.215,15.291L7.895,15.516L7.299,15.914V16.626Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+    </group>
+  </group>
+</vector>

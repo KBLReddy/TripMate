@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="24dp"
+    android:viewportWidth="32"
+    android:viewportHeight="24">
+  <group>
+    <clip-path
+        android:pathData="M0,4C0,1.791 1.791,0 4,0H28C30.209,0 32,1.791 32,4V20C32,22.209 30.209,24 28,24H4C1.791,24 0,22.209 0,20V4Z"/>
+    <group>
+      <clip-path
+          android:pathData="M0.002,0H31.994V24H0.002V0Z"/>
+      <path
+          android:pathData="M-4.1,0L16,12L-4.1,24V0ZM36.1,0L16,12L36.1,24V0Z"
+          android:fillColor="#18B637"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M-4.1,0L16,12L36.1,0H-4.1ZM-4.1,24L16,12L36.1,24H-4.1Z"
+          android:fillColor="#CF0921"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M36.1,0H32.355L-4.1,21.764V24H-0.354L36.1,2.236V0Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M22.942,12C22.942,13.841 22.211,15.606 20.91,16.907C19.608,18.209 17.843,18.94 16.002,18.94C14.162,18.94 12.397,18.209 11.095,16.907C9.794,15.606 9.063,13.841 9.063,12C9.063,10.16 9.793,8.395 11.094,7.094C12.396,5.793 14.16,5.063 16,5.063C17.84,5.063 19.604,5.793 20.906,7.094C22.207,8.395 22.938,10.16 22.938,12H22.942Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M-4.1,0V2.236L32.355,24H36.1V21.764L-0.354,0H-4.1Z"
+          android:fillColor="#ffffff"
+          android:fillType="evenOdd"/>
+      <path
+          android:pathData="M17.368,9.384L16.464,9.398L15.995,10.167L15.531,9.398L14.631,9.38L15.067,8.588L14.635,7.8L15.535,7.781L16.004,7.013L16.468,7.786L17.368,7.805L16.932,8.592L17.368,9.384ZM14.34,14.616L13.44,14.63L12.972,15.398L12.507,14.63L11.607,14.611L12.043,13.819L11.612,13.031L12.512,13.012L12.981,12.244L13.445,13.017L14.345,13.036L13.909,13.823L14.34,14.616ZM20.462,14.616L19.562,14.63L19.093,15.398L18.625,14.63L17.729,14.611L18.165,13.819L17.729,13.031L18.629,13.012L19.098,12.244L19.567,13.017L20.467,13.036L20.026,13.823L20.462,14.616Z"
+          android:strokeWidth="3.65625"
+          android:fillColor="#CF0921"
+          android:fillType="evenOdd"
+          android:strokeColor="#18B637"/>
+    </group>
+  </group>
+</vector>

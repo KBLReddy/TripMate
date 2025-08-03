@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="spacing_xl">20dp</dimen>
+    <dimen name="spacing_xxl">24dp</dimen>
+    <dimen name="spacing_xxxl">28dp</dimen>
+    <dimen name="spacing_huge">48dp</dimen>
+    <dimen name="spacing_massive">60dp</dimen>
+
+    <!-- Padding -->
+    <dimen name="padding_horizontal_content">50dp</dimen>
+
+    <!-- Sizes -->
+    <dimen name="icon_size_small">20dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+
+    <!-- Onboarding specific -->
+    <dimen name="onboarding_image_width">256dp</dimen>
+    <dimen name="onboarding_image_height">384dp</dimen>
+    <dimen name="onboarding_image_corner_radius">32dp</dimen>
+
+    <!-- Dots indicator -->
+    <dimen name="dot_size">8dp</dimen>
+    <dimen name="dot_selected_width">28dp</dimen>
+    <dimen name="dot_corner_radius">4dp</dimen>
+
+    <!-- Animation -->
+    <integer name="animation_duration_short">300</integer>
+</resources>

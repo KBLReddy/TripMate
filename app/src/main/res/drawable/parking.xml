@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="45dp"
+    android:height="45dp"
+    android:viewportWidth="45"
+    android:viewportHeight="45">
+  <path
+      android:pathData="M32,29.626H36V32.626C36,33.178 35.552,33.626 35,33.626H33C32.448,33.626 32,33.178 32,32.626V29.626Z"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#6B6E80"/>
+  <path
+      android:pathData="M10,29.626H14V32.626C14,33.178 13.552,33.626 13,33.626H11C10.448,33.626 10,33.178 10,32.626V29.626Z"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#6B6E80"/>
+  <path
+      android:pathData="M14,19.626H32C34.209,19.626 36,21.417 36,23.626V28.626C36,29.178 35.552,29.626 35,29.626H11C10.448,29.626 10,29.178 10,28.626V23.626C10,21.417 11.791,19.626 14,19.626Z"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#6B6E80"/>
+  <path
+      android:pathData="M32,23.626C32.552,23.626 33,24.074 33,24.626C33,25.178 32.552,25.626 32,25.626C31.448,25.626 31,25.178 31,24.626C31,24.074 31.448,23.626 32,23.626Z"
+      android:fillColor="#6B6E80"/>
+  <path
+      android:pathData="M14,23.626C14.552,23.626 15,24.074 15,24.626C15,25.178 14.552,25.626 14,25.626C13.448,25.626 13,25.178 13,24.626C13,24.074 13.448,23.626 14,23.626Z"
+      android:fillColor="#6B6E80"/>
+  <path
+      android:pathData="M15.693,11.626H30.307C30.724,11.626 31.097,11.885 31.243,12.275L34,19.626H12L14.757,12.275C14.903,11.885 15.276,11.626 15.693,11.626Z"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#6B6E80"/>
+  <path
+      android:pathData="M9,16.626H12V18.626H9V16.626Z"
+      android:fillColor="#6B6E80"/>
+  <path
+      android:pathData="M34,16.626H37V18.626H34V16.626Z"
+      android:fillColor="#6B6E80"/>
+  <path
+      android:pathData="M17,24.626H29"
+      android:strokeWidth="2"
+      android:fillColor="#00000000"
+      android:strokeColor="#6B6E80"/>
+</vector>
