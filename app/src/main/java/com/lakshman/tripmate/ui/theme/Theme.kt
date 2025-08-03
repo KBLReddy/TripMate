@@ -115,6 +115,7 @@ val MaterialTheme.tripMateColors: TripMateCustomColors
     @Composable
     @ReadOnlyComposable
     get() = LocalTripMateCustomColors.current
+
 val MaterialTheme.tripMateTypography: TripMateTypography
     @Composable
     @ReadOnlyComposable

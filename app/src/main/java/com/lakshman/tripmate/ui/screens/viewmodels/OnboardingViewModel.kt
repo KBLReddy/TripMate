@@ -3,6 +3,7 @@ package com.lakshman.tripmate.ui.screens.viewmodels
 import android.Manifest
 import android.content.Context
 import android.content.pm.PackageManager
+import android.util.Log
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -14,10 +15,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
-sealed class OnboardingResult {
-    object Success : OnboardingResult()
-    data class Error(val message: String) : OnboardingResult()
-}
 
 data class OnboardingUiState(
     val showOnboarding: Boolean = true,
@@ -55,6 +52,7 @@ class OnboardingViewModel @Inject constructor(
                     isLoading = false
                 )
             } catch (e: Exception) {
+                Log.e("OnboardingViewModel","error on checkLocationPermission: $e")
                 _uiState.value = _uiState.value.copy(
                     isLoading = false,
                     errorMessage = "Failed to check location permission"
@@ -89,6 +87,7 @@ class OnboardingViewModel @Inject constructor(
                 repository.setOnBoardingCompleted(true)
                 _uiState.value = _uiState.value.copy(isOnboardingComplete = true)
             } catch (e: Exception) {
+                Log.e("OnboardingViewModel","error on completeOnboarding: $e")
                 _uiState.value = _uiState.value.copy(
                     errorMessage = "Failed to complete onboarding"
                 )
